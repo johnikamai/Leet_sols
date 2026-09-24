@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/johnikamai/Leet_sols/tree/master/0011-container-with-most-water) |
 | [0496-next-greater-element-i](https://github.com/johnikamai/Leet_sols/tree/master/0496-next-greater-element-i) |
+| [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
 | [0739-daily-temperatures](https://github.com/johnikamai/Leet_sols/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/johnikamai/Leet_sols/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/johnikamai/Leet_sols/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
 ## Simulation
 |  |
@@ -64,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/johnikamai/Leet_sols/tree/master/0168-excel-sheet-column-title) |
+## Linked List
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
+## Design
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
