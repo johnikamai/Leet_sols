@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/johnikamai/Leet_sols/tree/master/0239-sliding-window-maximum) |
 | [0496-next-greater-element-i](https://github.com/johnikamai/Leet_sols/tree/master/0496-next-greater-element-i) |
 | [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/johnikamai/Leet_sols/tree/master/0641-design-circular-deque) |
 | [0682-baseball-game](https://github.com/johnikamai/Leet_sols/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/johnikamai/Leet_sols/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/johnikamai/Leet_sols/tree/master/0875-koko-eating-bananas) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/johnikamai/Leet_sols/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/johnikamai/Leet_sols/tree/master/0641-design-circular-deque) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
 ## Simulation
 |  |
@@ -79,10 +81,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/johnikamai/Leet_sols/tree/master/0641-design-circular-deque) |
 ## Design
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/johnikamai/Leet_sols/tree/master/0641-design-circular-deque) |
 ## Sliding Window
 |  |
 | ------- |
