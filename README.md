@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/johnikamai/Leet_sols/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/johnikamai/Leet_sols/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/johnikamai/Leet_sols/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/johnikamai/Leet_sols/tree/master/0739-daily-temperatures) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/johnikamai/Leet_sols/tree/master/0155-min-stack) |
 | [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/johnikamai/Leet_sols/tree/master/0641-design-circular-deque) |
 ## Sliding Window
