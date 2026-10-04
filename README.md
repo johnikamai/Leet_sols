@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/johnikamai/Leet_sols/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/johnikamai/Leet_sols/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/johnikamai/Leet_sols/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2490-circular-sentence](https://github.com/johnikamai/Leet_sols/tree/master/2490-circular-sentence) |
 ## Counting
 |  |
 | ------- |
