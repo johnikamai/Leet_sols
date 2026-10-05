@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/johnikamai/Leet_sols/tree/master/0011-container-with-most-water) |
+| [0876-middle-of-the-linked-list](https://github.com/johnikamai/Leet_sols/tree/master/0876-middle-of-the-linked-list) |
 | [0925-long-pressed-name](https://github.com/johnikamai/Leet_sols/tree/master/0925-long-pressed-name) |
 ## Greedy
 |  |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0622-design-circular-queue](https://github.com/johnikamai/Leet_sols/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/johnikamai/Leet_sols/tree/master/0641-design-circular-deque) |
+| [0876-middle-of-the-linked-list](https://github.com/johnikamai/Leet_sols/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
