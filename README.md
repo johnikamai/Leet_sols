@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/johnikamai/Leet_sols/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
 | [2239-find-closest-number-to-zero](https://github.com/johnikamai/Leet_sols/tree/master/2239-find-closest-number-to-zero) |
+| [2496-maximum-value-of-a-string-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/johnikamai/Leet_sols/tree/master/2848-points-that-intersect-with-cars) |
 ## Two Pointers
 |  |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1812-determine-color-of-a-chessboard-square](https://github.com/johnikamai/Leet_sols/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/johnikamai/Leet_sols/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2490-circular-sentence](https://github.com/johnikamai/Leet_sols/tree/master/2490-circular-sentence) |
+| [2496-maximum-value-of-a-string-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 ## Counting
 |  |
 | ------- |
