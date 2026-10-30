@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/johnikamai/Leet_sols/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/johnikamai/Leet_sols/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/johnikamai/Leet_sols/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/johnikamai/Leet_sols/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
 | [2239-find-closest-number-to-zero](https://github.com/johnikamai/Leet_sols/tree/master/2239-find-closest-number-to-zero) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/johnikamai/Leet_sols/tree/master/0496-next-greater-element-i) |
+| [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/johnikamai/Leet_sols/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2848-points-that-intersect-with-cars](https://github.com/johnikamai/Leet_sols/tree/master/2848-points-that-intersect-with-cars) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Quickselect
 |  |
