@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3674-minimum-operations-to-equalize-array](https://github.com/johnikamai/Leet_sols/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3697-compute-decimal-representation](https://github.com/johnikamai/Leet_sols/tree/master/3697-compute-decimal-representation) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
 | [3978-unique-middle-element](https://github.com/johnikamai/Leet_sols/tree/master/3978-unique-middle-element) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/johnikamai/Leet_sols/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3996-even-number-of-knight-moves](https://github.com/johnikamai/Leet_sols/tree/master/3996-even-number-of-knight-moves) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2287-rearrange-characters-to-make-target-string](https://github.com/johnikamai/Leet_sols/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2848-points-that-intersect-with-cars](https://github.com/johnikamai/Leet_sols/tree/master/2848-points-that-intersect-with-cars) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
+| [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/johnikamai/Leet_sols/tree/master/0682-baseball-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/johnikamai/Leet_sols/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
 ## Quickselect
 |  |
 | ------- |
