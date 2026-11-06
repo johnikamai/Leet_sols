@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2558-take-gifts-from-the-richest-pile](https://github.com/johnikamai/Leet_sols/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2848-points-that-intersect-with-cars](https://github.com/johnikamai/Leet_sols/tree/master/2848-points-that-intersect-with-cars) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
+| [3206-alternating-groups-i](https://github.com/johnikamai/Leet_sols/tree/master/3206-alternating-groups-i) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/johnikamai/Leet_sols/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3697-compute-decimal-representation](https://github.com/johnikamai/Leet_sols/tree/master/3697-compute-decimal-representation) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/johnikamai/Leet_sols/tree/master/0239-sliding-window-maximum) |
+| [3206-alternating-groups-i](https://github.com/johnikamai/Leet_sols/tree/master/3206-alternating-groups-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
