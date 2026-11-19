@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/johnikamai/Leet_sols/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/johnikamai/Leet_sols/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/johnikamai/Leet_sols/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/johnikamai/Leet_sols/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/johnikamai/Leet_sols/tree/master/2085-count-common-words-with-one-occurrence) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0875-koko-eating-bananas](https://github.com/johnikamai/Leet_sols/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/johnikamai/Leet_sols/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/johnikamai/Leet_sols/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Stack
 |  |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/johnikamai/Leet_sols/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/johnikamai/Leet_sols/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
