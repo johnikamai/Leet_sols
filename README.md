@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2239-find-closest-number-to-zero](https://github.com/johnikamai/Leet_sols/tree/master/2239-find-closest-number-to-zero) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/johnikamai/Leet_sols/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/johnikamai/Leet_sols/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2848-points-that-intersect-with-cars](https://github.com/johnikamai/Leet_sols/tree/master/2848-points-that-intersect-with-cars) |
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/johnikamai/Leet_sols/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/johnikamai/Leet_sols/tree/master/0011-container-with-most-water) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/johnikamai/Leet_sols/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/johnikamai/Leet_sols/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/johnikamai/Leet_sols/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/johnikamai/Leet_sols/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
 ## Quickselect
