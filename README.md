@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3674-minimum-operations-to-equalize-array](https://github.com/johnikamai/Leet_sols/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3697-compute-decimal-representation](https://github.com/johnikamai/Leet_sols/tree/master/3697-compute-decimal-representation) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3833-count-dominant-indices](https://github.com/johnikamai/Leet_sols/tree/master/3833-count-dominant-indices) |
 | [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
 | [3978-unique-middle-element](https://github.com/johnikamai/Leet_sols/tree/master/3978-unique-middle-element) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/johnikamai/Leet_sols/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
@@ -196,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0746-min-cost-climbing-stairs](https://github.com/johnikamai/Leet_sols/tree/master/0746-min-cost-climbing-stairs) |
+## Enumeration
+|  |
+| ------- |
+| [3833-count-dominant-indices](https://github.com/johnikamai/Leet_sols/tree/master/3833-count-dominant-indices) |
 <!---LeetCode Topics End-->
