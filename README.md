@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/johnikamai/Leet_sols/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
 | [3206-alternating-groups-i](https://github.com/johnikamai/Leet_sols/tree/master/3206-alternating-groups-i) |
+| [3314-construct-the-minimum-bitwise-array-i](https://github.com/johnikamai/Leet_sols/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3354-make-array-elements-equal-to-zero](https://github.com/johnikamai/Leet_sols/tree/master/3354-make-array-elements-equal-to-zero) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/johnikamai/Leet_sols/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/johnikamai/Leet_sols/tree/master/3674-minimum-operations-to-equalize-array) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [3314-construct-the-minimum-bitwise-array-i](https://github.com/johnikamai/Leet_sols/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/johnikamai/Leet_sols/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Brainteaser
 |  |
