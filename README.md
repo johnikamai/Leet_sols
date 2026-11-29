@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/johnikamai/Leet_sols/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/johnikamai/Leet_sols/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1720-decode-xored-array](https://github.com/johnikamai/Leet_sols/tree/master/1720-decode-xored-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/johnikamai/Leet_sols/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/johnikamai/Leet_sols/tree/master/2085-count-common-words-with-one-occurrence) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [1720-decode-xored-array](https://github.com/johnikamai/Leet_sols/tree/master/1720-decode-xored-array) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/johnikamai/Leet_sols/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/johnikamai/Leet_sols/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Brainteaser
