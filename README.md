@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/johnikamai/Leet_sols/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/johnikamai/Leet_sols/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/johnikamai/Leet_sols/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3206-alternating-groups-i](https://github.com/johnikamai/Leet_sols/tree/master/3206-alternating-groups-i) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/johnikamai/Leet_sols/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3354-make-array-elements-equal-to-zero](https://github.com/johnikamai/Leet_sols/tree/master/3354-make-array-elements-equal-to-zero) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/johnikamai/Leet_sols/tree/master/0031-next-permutation) |
 | [0876-middle-of-the-linked-list](https://github.com/johnikamai/Leet_sols/tree/master/0876-middle-of-the-linked-list) |
 | [0925-long-pressed-name](https://github.com/johnikamai/Leet_sols/tree/master/0925-long-pressed-name) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/johnikamai/Leet_sols/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Greedy
 |  |
 | ------- |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/johnikamai/Leet_sols/tree/master/0682-baseball-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/johnikamai/Leet_sols/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/johnikamai/Leet_sols/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3354-make-array-elements-equal-to-zero](https://github.com/johnikamai/Leet_sols/tree/master/3354-make-array-elements-equal-to-zero) |
 | [3360-stone-removal-game](https://github.com/johnikamai/Leet_sols/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
