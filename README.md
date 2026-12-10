@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2085-count-common-words-with-one-occurrence](https://github.com/johnikamai/Leet_sols/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2239-find-closest-number-to-zero](https://github.com/johnikamai/Leet_sols/tree/master/2239-find-closest-number-to-zero) |
 | [2256-minimum-average-difference](https://github.com/johnikamai/Leet_sols/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2295-replace-elements-in-an-array) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/johnikamai/Leet_sols/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/johnikamai/Leet_sols/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/johnikamai/Leet_sols/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/johnikamai/Leet_sols/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2295-replace-elements-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2295-replace-elements-in-an-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/johnikamai/Leet_sols/tree/master/2848-points-that-intersect-with-cars) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/johnikamai/Leet_sols/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/johnikamai/Leet_sols/tree/master/0682-baseball-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/johnikamai/Leet_sols/tree/master/2073-time-needed-to-buy-tickets) |
+| [2295-replace-elements-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2295-replace-elements-in-an-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/johnikamai/Leet_sols/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/johnikamai/Leet_sols/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3354-make-array-elements-equal-to-zero](https://github.com/johnikamai/Leet_sols/tree/master/3354-make-array-elements-equal-to-zero) |
