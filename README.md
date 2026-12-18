@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/johnikamai/Leet_sols/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2848-points-that-intersect-with-cars](https://github.com/johnikamai/Leet_sols/tree/master/2848-points-that-intersect-with-cars) |
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/johnikamai/Leet_sols/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/johnikamai/Leet_sols/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/johnikamai/Leet_sols/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/johnikamai/Leet_sols/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2287-rearrange-characters-to-make-target-string](https://github.com/johnikamai/Leet_sols/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2295-replace-elements-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2295-replace-elements-in-an-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/johnikamai/Leet_sols/tree/master/2848-points-that-intersect-with-cars) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/johnikamai/Leet_sols/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/johnikamai/Leet_sols/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
@@ -229,4 +231,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3833-count-dominant-indices](https://github.com/johnikamai/Leet_sols/tree/master/3833-count-dominant-indices) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/johnikamai/Leet_sols/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Segment Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/johnikamai/Leet_sols/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 <!---LeetCode Topics End-->
