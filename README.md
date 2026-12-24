@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/johnikamai/Leet_sols/tree/master/0011-container-with-most-water) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/johnikamai/Leet_sols/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/johnikamai/Leet_sols/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/johnikamai/Leet_sols/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/johnikamai/Leet_sols/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/johnikamai/Leet_sols/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/johnikamai/Leet_sols/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -93,12 +95,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2287-rearrange-characters-to-make-target-string](https://github.com/johnikamai/Leet_sols/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2490-circular-sentence](https://github.com/johnikamai/Leet_sols/tree/master/2490-circular-sentence) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/johnikamai/Leet_sols/tree/master/2496-maximum-value-of-a-string-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/johnikamai/Leet_sols/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [2085-count-common-words-with-one-occurrence](https://github.com/johnikamai/Leet_sols/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/johnikamai/Leet_sols/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [3046-split-the-array](https://github.com/johnikamai/Leet_sols/tree/master/3046-split-the-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/johnikamai/Leet_sols/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3978-unique-middle-element](https://github.com/johnikamai/Leet_sols/tree/master/3978-unique-middle-element) |
 ## Queue
 |  |
@@ -218,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/johnikamai/Leet_sols/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/johnikamai/Leet_sols/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/johnikamai/Leet_sols/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/johnikamai/Leet_sols/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/johnikamai/Leet_sols/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/johnikamai/Leet_sols/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3842-toggle-light-bulbs](https://github.com/johnikamai/Leet_sols/tree/master/3842-toggle-light-bulbs) |
