@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/johnikamai/Leet_sols/tree/master/0875-koko-eating-bananas) |
 | [0888-fair-candy-swap](https://github.com/johnikamai/Leet_sols/tree/master/0888-fair-candy-swap) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/johnikamai/Leet_sols/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1266-minimum-time-visiting-all-points](https://github.com/johnikamai/Leet_sols/tree/master/1266-minimum-time-visiting-all-points) |
 | [1331-rank-transform-of-an-array](https://github.com/johnikamai/Leet_sols/tree/master/1331-rank-transform-of-an-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/johnikamai/Leet_sols/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/johnikamai/Leet_sols/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/johnikamai/Leet_sols/tree/master/0168-excel-sheet-column-title) |
+| [1266-minimum-time-visiting-all-points](https://github.com/johnikamai/Leet_sols/tree/master/1266-minimum-time-visiting-all-points) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/johnikamai/Leet_sols/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3360-stone-removal-game](https://github.com/johnikamai/Leet_sols/tree/master/3360-stone-removal-game) |
 | [3697-compute-decimal-representation](https://github.com/johnikamai/Leet_sols/tree/master/3697-compute-decimal-representation) |
@@ -246,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/johnikamai/Leet_sols/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/johnikamai/Leet_sols/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
